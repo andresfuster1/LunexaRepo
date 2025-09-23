@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "lunexa-web-app",
+  "version": "1.0.0",
+  "description": "Lunexa - AI-Powered E-Learning Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "echo 'Build process for static files'",
+    "test": "echo 'No tests specified yet'",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "e-learning",
+    "ai",
+    "education",
+    "nodejs",
+    "express"
+  ],
+  "author": "Andre Fuster",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/lunexa-web-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/lunexa-web-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/lunexa-web-app#readme"
+}
